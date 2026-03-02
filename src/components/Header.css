@@ -1,0 +1,29 @@
+.header {
+  background: #5d4a34;
+  color: white;
+  padding: 1rem 2rem;
+}
+
+.header nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+  justify-content: center;
+  align-items: center;
+}
+
+.header nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 1rem;
+}
+
+.header nav ul li a:hover {
+  color: #a8d5a1;
+}
+
+.jasmine {
+  height: 30px;
+}

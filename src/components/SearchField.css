@@ -1,0 +1,19 @@
+.search-field {
+  display: flex;
+  justify-content: center;
+  padding: 1.5rem 1rem;
+}
+
+.search-field input {
+  width: 100%;
+  max-width: 500px;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+.search-field input:focus {
+  border-color: #4caf50;
+}
