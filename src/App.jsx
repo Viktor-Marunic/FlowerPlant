@@ -7,34 +7,39 @@ import CreatePlant from "./views/CreatePlant";
 import UpdatePlant from "./views/UpdatePlant";
 import About from "./views/About";
 
-const router = createBrowserRouter([
+const router = createBrowserRouter(
+  [
+    {
+      path: "/",
+      element: <Layout />,
+      children: [
+        {
+          index: true,
+          element: <Home />,
+        },
+        {
+          path: "/myplants",
+          element: <MyPlants />,
+        },
+        {
+          path: "/myplants/create",
+          element: <CreatePlant />,
+        },
+        {
+          path: "/myplants/update/:id",
+          element: <UpdatePlant />,
+        },
+        {
+          path: "/about",
+          element: <About />,
+        },
+      ],
+    },
+  ],
   {
-    path: "/",
-    element: <Layout />,
-    children: [
-      {
-        index: true,
-        element: <Home />,
-      },
-      {
-        path: "/myplants",
-        element: <MyPlants />,
-      },
-      {
-        path: "/myplants/create",
-        element: <CreatePlant />,
-      },
-      {
-        path: "/myplants/update/:id",
-        element: <UpdatePlant />,
-      },
-      {
-        path: "/about",
-        element: <About />,
-      },
-    ],
-  },
-]);
+    basename: "/FlowerPlant",
+  }
+);
 
 function App() {
   return <RouterProvider router={router} />;
